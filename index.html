@@ -1,172 +1,108 @@
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>WebStudio</title>
-    <!-- Нормалізатор стилів -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
-      integrity="sha512-q6WgHqiHlKyOqslT/YMNgodHD03Y3LVZXuDz08PADBA0BT8Ca96SREq79ago7c/5Whcs1m7WjWxB6UiIav0+Q=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-    <!-- Власні стилі -->
-    <link rel="stylesheet" href="./css/styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Modern Normalize -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/2.0.0/modern-normalize.min.css">
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="./css/styles.css">
   </head>
   <body>
-    <!-- ХЕДЕР -->
+
+    <!-- Header -->
     <header class="header">
       <div class="container header-container">
         <nav class="header-nav">
-          <a href="./index.html" class="logo">Web<span class="logo-part">Studio</span></a>
+          <a class="logo header-logo" href="./index.html">Web<span class="logo-part">Studio</span></a>
           <ul class="nav-list">
-            <li class="nav-item"><a href="./index.html" class="nav-link current">Студія</a></li>
-            <li class="nav-item"><a href="" class="nav-link">Портфоліо</a></li>
-            <li class="nav-item"><a href="" class="nav-link">Контакти</a></li>
+            <li class="nav-item"><a class="nav-link current" href="./index.html">Studio</a></li>
+            <li class="nav-item"><a class="nav-link" href="">Portfolio</a></li>
+            <li class="nav-item"><a class="nav-link" href="">Contacts</a></li>
           </ul>
         </nav>
         <address class="contacts">
           <ul class="contacts-list">
-            <li class="contacts-item">
-              <a href="mailto:info@devstudio.com" class="contacts-link">info@devstudio.com</a>
-            </li>
-            <li class="contacts-item">
-              <a href="tel:+380961111111" class="contacts-link">+38 (096) 111-11-11</a>
-            </li>
+            <li class="contacts-item"><a class="contacts-link" href="mailto:info@devstudio.com">info@devstudio.com</a></li>
+            <li class="contacts-item"><a class="contacts-link" href="tel:+110001111111">+11 (000) 111-11-11</a></li>
           </ul>
         </address>
       </div>
     </header>
 
-    <!-- ГОЛОВНИЙ ВМІСТ -->
     <main>
-      <!-- Секція Герой -->
+      <!-- Hero Section -->
       <section class="hero">
         <div class="container">
-          <h1 class="hero-title">Ефективні рішення для вашого бізнесу</h1>
-          <button type="button" class="hero-btn" data-modal-open>Замовити послугу</button>
+          <h1 class="hero-title">Effective Solutions for Your Business</h1>
+          <button class="hero-btn" type="button" data-modal-open>Order Service</button>
         </div>
       </section>
     </main>
 
-    <!-- ФУТЕР -->
-    <footer class="footer">
-      <div class="container footer-container">
-        <div class="footer-logo-box">
-          <a href="./index.html" class="logo footer-logo">Web<span class="logo-part">Studio</span></a>
-          <p class="footer-text">
-            Привносимо дух інновацій та підходимо до кожної задачі з ідеальним дизайном.
-          </p>
-        </div>
-        <!-- Форма підписки у футері -->
-        <div class="footer-subscribe">
-          <p class="footer-subscribe-title">Підпишіться на розсилку</p>
-          <form class="footer-form">
-            <label class="footer-form-label">
-              <input
-                type="email"
-                name="subscribe-email"
-                class="footer-form-input"
-                placeholder="E-mail"
-                required
-              />
-            </label>
-            <button type="submit" class="footer-form-btn">
-              Підписатися
-              <svg class="footer-btn-icon" width="24" height="24">
-                <use href="./images/icons.svg#icon-send"></use>
-              </svg>
-            </button>
-          </form>
-        </div>
-      </div>
-    </footer>
-
-    <!-- БЕДКРОП ТА МОДАЛЬНЕ ВІКНО -->
+    <!-- Backdrop & Modal Window -->
     <div class="backdrop" data-modal>
       <div class="modal">
-        <button type="button" class="modal-close-btn" data-modal-close>
+        <button class="modal-close-btn" type="button" data-modal-close>
           <svg class="modal-close-icon" width="8" height="8">
             <use href="./images/icons.svg#icon-close"></use>
           </svg>
         </button>
-
-        <p class="modal-title">Залиште свої контактні дані, і ми перетелефонуємо</p>
-
+        <p class="modal-title">Leave your contacts and we will call you back</p>
         <form class="modal-form">
-          <div class="modal-field-wrapper">
-            <label for="user-name" class="modal-label">Ім'я</label>
+          <div class="modal-field">
+            <label class="modal-label" for="user-name">Name</label>
             <div class="modal-input-wrap">
-              <input type="text" name="user-name" id="user-name" class="modal-input" required />
+              <input class="modal-input" type="text" name="user-name" id="user-name">
               <svg class="modal-icon" width="18" height="18">
                 <use href="./images/icons.svg#icon-person"></use>
               </svg>
             </div>
           </div>
-
-          <div class="modal-field-wrapper">
-            <label for="user-phone" class="modal-label">Телефон</label>
+          <div class="modal-field">
+            <label class="modal-label" for="phone">Phone</label>
             <div class="modal-input-wrap">
-              <input type="tel" name="user-phone" id="user-phone" class="modal-input" required />
+              <input class="modal-input" type="tel" name="phone" id="phone">
               <svg class="modal-icon" width="18" height="18">
                 <use href="./images/icons.svg#icon-phone"></use>
               </svg>
             </div>
           </div>
-
-          <div class="modal-field-wrapper">
-            <label for="user-email" class="modal-label">Пошта</label>
+          <div class="modal-field">
+            <label class="modal-label" for="email">Email</label>
             <div class="modal-input-wrap">
-              <input type="email" name="user-email" id="user-email" class="modal-input" required />
+              <input class="modal-input" type="email" name="email" id="email">
               <svg class="modal-icon" width="18" height="18">
                 <use href="./images/icons.svg#icon-email"></use>
               </svg>
             </div>
           </div>
-
-          <div class="modal-field-wrapper modal-field-textarea">
-            <label for="user-comment" class="modal-label">Коментар</label>
-            <textarea
-              name="user-comment"
-              id="user-comment"
-              class="modal-message"
-              placeholder="Введіть текст"
-            ></textarea>
+          <div class="modal-field modal-field-textarea">
+            <label class="modal-label" for="user-comment">Comment</label>
+            <textarea class="modal-textarea" name="user-comment" id="user-comment" placeholder="Text input"></textarea>
           </div>
-
-          <div class="modal-checkbox-wrapper">
-            <input
-              type="checkbox"
-              name="user-privacy"
-              id="user-privacy"
-              class="modal-checkbox visually-hidden"
-              value="true"
-              required
-            />
-            <label for="user-privacy" class="modal-checkbox-label">
-              <span class="modal-custom-checkbox">
+          <div class="modal-field-checkbox">
+            <input class="modal-checkbox visually-hidden" type="checkbox" name="user-privacy" id="user-privacy" value="true">
+            <label class="modal-checkbox-label" for="user-privacy">
+              <span class="modal-checkbox-span">
                 <svg class="modal-checkbox-icon" width="10" height="8">
                   <use href="./images/icons.svg#icon-vector"></use>
                 </svg>
               </span>
-              Погоджуюся з розсилкою та прийманням&nbsp;<a href="#" class="modal-privacy-link"
-                >Умов договору</a
-              >
+              I accept the terms and conditions of the&nbsp;<a class="privacy-link" href="">Privacy Policy</a>
             </label>
           </div>
-
-          <button type="submit" class="modal-submit-btn">Відправити</button>
+          <button class="modal-submit-btn" type="submit">Send</button>
         </form>
       </div>
     </div>
 
-    <!-- Підключення скрипта модального вікна -->
+    <!-- JavaScript -->
     <script src="./js/modal.js"></script>
   </body>
 </html>
